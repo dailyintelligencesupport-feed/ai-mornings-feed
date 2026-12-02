@@ -590,5 +590,35 @@ AI Generated</description>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
   </item>
+  <item>
+    <title>Agentic Mornings — December 1, 2026: Frontier Safety Evaluations — How Labs Decide a Model Is Safe to Train and Ship</title>
+    <description>Anthropic delays its next frontier model six weeks for safety, AWS puts agents inside office documents, OpenAI countersues Apple, and Claude finds a quantum attack on lattice crypto — then a deep dive on frontier safety evaluations, the gates that decide whether a model gets trained or shipped.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/ep-818f8fd6-eaf5-4204-a31a-1bb2b5062492.mp3" length="9550206" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-818f8fd6-eaf5-4204-a31a-1bb2b5062492</guid>
+    <pubDate>Tue, 01 Dec 2026 12:59:51 +0000</pubDate>
+    <itunes:duration>1191</itunes:duration>
+  
+    <itunes:season>1</itunes:season>
+    <itunes:episode>38</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
+  </item>
+  <item>
+    <title>Agentic Mornings — December 2, 2026: Agentic Coding Workflows — How Coding Agents Ship Real Software</title>
+    <description>Amazon&apos;s Ergo and NVIDIA&apos;s Nemotron 4 put coding agents in the spotlight — then a deep dive on how coding agents ship real software, from the plan-code-test loop to the review gate.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/ep-9fa88e2e-adb7-461d-8e4e-8b0c9beccfa2.mp3" length="15929502" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-9fa88e2e-adb7-461d-8e4e-8b0c9beccfa2</guid>
+    <pubDate>Wed, 02 Dec 2026 12:33:50 +0000</pubDate>
+    <itunes:duration>1325</itunes:duration>
+  
+    <itunes:season>1</itunes:season>
+    <itunes:episode>39</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
+  </item>
 </channel>
 </rss>
