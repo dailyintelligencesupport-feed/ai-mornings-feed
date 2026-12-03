@@ -620,5 +620,20 @@ AI Generated</description>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
   </item>
+  <item>
+    <title>Agentic Mornings — December 3, 2026: Continuous Batching — How AI Serves a Million Requests Without Melting Down</title>
+    <description>Jeff Dean&apos;s Discovery Loop raises a .2B seed round and DeepSeek open-sources its production inference engine — then a deep dive on continuous batching, the scheduler that lets one GPU serve a million requests.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/ep-b7aaf6b3-6dd8-4820-8dc4-262c81d0cf20.mp3" length="16213182" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-b7aaf6b3-6dd8-4820-8dc4-262c81d0cf20</guid>
+    <pubDate>Thu, 03 Dec 2026 12:35:02 +0000</pubDate>
+    <itunes:duration>1349</itunes:duration>
+  
+    <itunes:season>1</itunes:season>
+    <itunes:episode>40</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
+  </item>
 </channel>
 </rss>
