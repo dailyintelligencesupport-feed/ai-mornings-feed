@@ -635,5 +635,20 @@ AI Generated</description>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
   </item>
+  <item>
+    <title>Agentic Mornings — December 4, 2026: Synthetic Data — How AI Trains on Data That Never Existed</title>
+    <description>The White House AI accord gets its first safety deadlines, DeepSeek may stop open-releasing its best models, Google launches MedGemma 2, and MiniMax unveils a 2.74-trillion-parameter model — then a deep dive on synthetic data, how AI trains on data that never existed.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/ep-22dd9351-db63-4ea3-b1ec-518afe67f3c8.mp3" length="16599966" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-22dd9351-db63-4ea3-b1ec-518afe67f3c8</guid>
+    <pubDate>Fri, 04 Dec 2026 12:53:42 +0000</pubDate>
+    <itunes:duration>1381</itunes:duration>
+  
+    <itunes:season>1</itunes:season>
+    <itunes:episode>41</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
+  </item>
 </channel>
 </rss>
