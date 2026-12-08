@@ -650,5 +650,20 @@ AI Generated</description>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
   </item>
+  <item>
+    <title>Agentic Mornings — December 7, 2026: Dataset Curation — How AI Learns From the Data You Choose</title>
+    <description>Blue Origin takes AI compute to orbit, a billion-dollar bet lands on training-data curation, and Anthropic defends its safety record — then a deep dive on dataset curation, how the data you pick decides what a model can learn, what it costs, and how you know the mix is working.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/ep-592b8d19-2903-426b-a7cd-4cad019a94a6.mp3" length="16690686" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-592b8d19-2903-426b-a7cd-4cad019a94a6</guid>
+    <pubDate>Mon, 07 Dec 2026 12:35:57 +0000</pubDate>
+    <itunes:duration>1389</itunes:duration>
+  
+    <itunes:season>1</itunes:season>
+    <itunes:episode>42</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
+  </item>
 </channel>
 </rss>
