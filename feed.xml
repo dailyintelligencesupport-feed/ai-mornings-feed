@@ -680,5 +680,20 @@ AI Generated</description>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
   </item>
+  <item>
+    <title>Agentic Mornings — December 9, 2026: LLM Observability and Tracing in Production</title>
+    <description>Anthropic&apos;s coding-agent trial started more projects but finished no more papers, Google&apos;s Nano Banana 3 turns images into billable layers, Harvard&apos;s MedLog flight-records medical AI — then the deep dive: LLM observability and tracing in production, how to watch your agents live.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/ep-35234b2d-ed54-4b2c-9bcf-a4313dbadfb2.mp3" length="15623358" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-35234b2d-ed54-4b2c-9bcf-a4313dbadfb2</guid>
+    <pubDate>Wed, 09 Dec 2026 12:34:42 +0000</pubDate>
+    <itunes:duration>1300</itunes:duration>
+  
+    <itunes:season>1</itunes:season>
+    <itunes:episode>44</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
+  </item>
 </channel>
 </rss>
