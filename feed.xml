@@ -695,5 +695,20 @@ AI Generated</description>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
   </item>
+  <item>
+    <title>Agentic Mornings — December 10, 2026: Model Routing and Cascading</title>
+    <description>Google&apos;s Gemini agent now runs Claude and soon OpenAI models, Exa raises $500M to be search for agents, Anthropic gives every agent its own credential, and OpenAI&apos;s Astra redesigned a Mazda in simulation — then the deep dive: model routing and cascading, sending every request to the right model at the right price.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/ep-1f2ad7b2-ada2-47df-be77-3ab239616bd7.mp3" length="16622718" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-1f2ad7b2-ada2-47df-be77-3ab239616bd7</guid>
+    <pubDate>Thu, 10 Dec 2026 12:38:12 +0000</pubDate>
+    <itunes:duration>1383</itunes:duration>
+  
+    <itunes:season>1</itunes:season>
+    <itunes:episode>45</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
+  </item>
 </channel>
 </rss>
