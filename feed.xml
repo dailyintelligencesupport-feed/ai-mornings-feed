@@ -710,5 +710,20 @@ AI Generated</description>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
   </item>
+  <item>
+    <title>Agentic Mornings — December 11, 2026: Diffusion Models and Video Generation</title>
+    <description>Black Forest Labs buys a robot company, DeepMind maps the cell&apos;s switches, Anthropic delays its frontier model, and Waymo&apos;s 220-million-mile safety audit — then how diffusion models learn to create images and video by un-blurring noise.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/ep-63112bf8-5eb8-4cbc-819c-a98a93c2ac34.mp3" length="15991998" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-63112bf8-5eb8-4cbc-819c-a98a93c2ac34</guid>
+    <pubDate>Fri, 11 Dec 2026 14:25:28 +0000</pubDate>
+    <itunes:duration>1331</itunes:duration>
+  
+    <itunes:season>1</itunes:season>
+    <itunes:episode>46</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
+  </item>
 </channel>
 </rss>
