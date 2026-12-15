@@ -725,5 +725,20 @@ AI Generated</description>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
   </item>
+  <item>
+    <title>Agentic Mornings — December 14, 2026: Formal Verification — How Machines Check AI&apos;s Work, Proof by Proof</title>
+    <description>A flagship that runs all day, Mozilla&apos;s machine-checked bug hunt, cryptographers asking for defender access, and a claimed Riemann proof with receipts — then formal verification from first principles: sampling vs proving, the specification trap, and the TPM lens.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/ep-c9d3be8b-6df2-4f42-a46f-afe51d7b2385.mp3" length="15568638" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-c9d3be8b-6df2-4f42-a46f-afe51d7b2385</guid>
+    <pubDate>Mon, 14 Dec 2026 14:04:11 +0000</pubDate>
+    <itunes:duration>1295</itunes:duration>
+  
+    <itunes:season>1</itunes:season>
+    <itunes:episode>47</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
+  </item>
 </channel>
 </rss>
