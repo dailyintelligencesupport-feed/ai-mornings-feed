@@ -755,5 +755,20 @@ AI Generated</description>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
   </item>
+  <item>
+    <title>Agentic Mornings — December 16, 2026: Decision Models — Why Agents Need Probabilities, Not Paragraphs</title>
+    <description>Google and Nvidia both ship decision models that score options instead of writing text, Anthropic counts forty-three thousand agents inside its own walls, Nvidia reportedly halts compliant chip shipments to China, and the New York Times licenses its journalism to Google — then decision models from first principles: probabilities, calibration, thresholds, and when to escalate.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/ep-e0e9ed0c-2a1e-4d87-a067-cb13edefa173.mp3" length="15414980" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-e0e9ed0c-2a1e-4d87-a067-cb13edefa173</guid>
+    <pubDate>Wed, 16 Dec 2026 14:21:19 +0000</pubDate>
+    <itunes:duration>1282</itunes:duration>
+  
+    <itunes:season>1</itunes:season>
+    <itunes:episode>49</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
+  </item>
 </channel>
 </rss>
