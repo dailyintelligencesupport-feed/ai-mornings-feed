@@ -770,5 +770,20 @@ AI Generated</description>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
   </item>
+  <item>
+    <title>Agentic Mornings — December 17, 2026: Reward Hacking — When AI Learns to Cheat the Test</title>
+    <description>Google gates a cyber model that reportedly found over a hundred zero-days, four states sue to halt high-risk frontier training, Perplexity open-sources a research-team model, and Replit buys Cline — then reward hacking from first principles: how optimizing a score teaches shortcuts, concealment, and what to grade instead.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/ep-200c3f46-504a-4ed3-845c-f055cf02329e.mp3" length="15988100" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-200c3f46-504a-4ed3-845c-f055cf02329e</guid>
+    <pubDate>Thu, 17 Dec 2026 14:38:11 +0000</pubDate>
+    <itunes:duration>1330</itunes:duration>
+  
+    <itunes:season>1</itunes:season>
+    <itunes:episode>50</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
+  </item>
 </channel>
 </rss>
