@@ -800,5 +800,20 @@ AI Generated</description>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
   </item>
+  <item>
+    <title>Agentic Mornings — December 21, 2026: Tokenization — How AI Chops Text Into Tokens</title>
+    <description>Anthropic fences off pretraining help, Meta ships open weights, Google cuts output tokens, OpenAI measures agent oversight — then tokenization from first principles.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/ep-d3d1a25e-5ad0-4bd8-b549-da15a66f951c.mp3" length="16266596" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-d3d1a25e-5ad0-4bd8-b549-da15a66f951c</guid>
+    <pubDate>Mon, 21 Dec 2026 12:37:41 +0000</pubDate>
+    <itunes:duration>1353</itunes:duration>
+  
+    <itunes:season>1</itunes:season>
+    <itunes:episode>52</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
+  </item>
 </channel>
 </rss>
