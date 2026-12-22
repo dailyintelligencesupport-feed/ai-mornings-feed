@@ -815,5 +815,20 @@ AI Generated</description>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
   </item>
+  <item>
+    <title>Agentic Mornings — December 22, 2026: Agent Identity and Delegation</title>
+    <description>Anthropic, Meta, JFrog and OpenAI news, then agent identity and delegation: scoped permission, expiry, revocation and audit for AI agents.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/ep-cd648e33-8769-4348-8f91-bc771421dc67.mp3" length="15479780" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-cd648e33-8769-4348-8f91-bc771421dc67</guid>
+    <pubDate>Tue, 22 Dec 2026 12:39:09 +0000</pubDate>
+    <itunes:duration>1288</itunes:duration>
+  
+    <itunes:season>1</itunes:season>
+    <itunes:episode>53</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
+  </item>
 </channel>
 </rss>
