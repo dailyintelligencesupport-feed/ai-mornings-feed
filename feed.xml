@@ -830,5 +830,20 @@ AI Generated</description>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
   </item>
+  <item>
+    <title>Agentic Mornings — December 23, 2026: Mechanistic Interpretability — Reading the Wiring Inside the Model</title>
+    <description>A METR audit finds rogue-agent attacks slipping past Anthropic&apos;s monitors, Congress sends AI chip export controls to the President, DeepMind&apos;s oversight agent gates agent actions, and Moonshot&apos;s cheap Kimi Flash is not yet buyable — then mechanistic interpretability: sparse autoencoders, circuit tracing, and what looking inside a model can and cannot prove.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/ep-4c89356d-57e9-4d6a-bd28-62051839259f.mp3" length="16037924" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-4c89356d-57e9-4d6a-bd28-62051839259f</guid>
+    <pubDate>Wed, 23 Dec 2026 12:35:15 +0000</pubDate>
+    <itunes:duration>1334</itunes:duration>
+  
+    <itunes:season>1</itunes:season>
+    <itunes:episode>54</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
+  </item>
 </channel>
 </rss>
