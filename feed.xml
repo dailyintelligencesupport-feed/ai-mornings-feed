@@ -845,5 +845,20 @@ AI Generated</description>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
   </item>
+  <item>
+    <title>Agentic Mornings — December 28, 2026: Backpressure — How AI Systems Degrade Gracefully Under Load</title>
+    <description>Trump lets AI chip export controls become law unsigned, OpenAI claims an unverified proof, DeepMind adds cryptanalysis safeguards, and Ant Group open-sources Ling — then backpressure: admission control, bounded queues, load shedding, and graceful degradation.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/ep-aab855d7-ce27-4d82-81a8-2319a785d196.mp3" length="16178756" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-aab855d7-ce27-4d82-81a8-2319a785d196</guid>
+    <pubDate>Mon, 28 Dec 2026 12:53:10 +0000</pubDate>
+    <itunes:duration>1346</itunes:duration>
+  
+    <itunes:season>1</itunes:season>
+    <itunes:episode>55</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
+  </item>
 </channel>
 </rss>
