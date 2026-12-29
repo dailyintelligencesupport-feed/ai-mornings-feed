@@ -860,5 +860,20 @@ AI Generated</description>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
   </item>
+  <item>
+    <title>Agentic Mornings — December 29, 2026: The Sim-to-Real Gap — Why AI That Wins in the Lab Fails in Production</title>
+    <description>Anthropic removes a hidden device check, China sends its first national AI law to lawmakers, OpenAI adds live iPhone previews to Codex Cloud, and Tencent&apos;s Hypa harness lifts robot simulation scores — then a deep dive on the sim-to-real gap and why lab wins fail in production.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/ep-ca976156-b1f8-4424-ad1c-b913cc692830.mp3" length="15687716" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-ca976156-b1f8-4424-ad1c-b913cc692830</guid>
+    <pubDate>Tue, 29 Dec 2026 12:40:31 +0000</pubDate>
+    <itunes:duration>1305</itunes:duration>
+  
+    <itunes:season>1</itunes:season>
+    <itunes:episode>56</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
+  </item>
 </channel>
 </rss>
