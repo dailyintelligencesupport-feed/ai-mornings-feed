@@ -875,5 +875,20 @@ AI Generated</description>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
   </item>
+  <item>
+    <title>Agentic Mornings — December 30, 2026: Code, Weights, Data, Harness — What Is Actually Inside a Stolen AI Model</title>
+    <description>Google disclosed copied Gemini code with the weights question unanswered, Oracle reportedly borrows billions for Jalapeno chips, Congress sets an AI safety hearing, and Robbyant raises six billion yuan — plus a deep dive on code vs weights vs data vs harness, and what is actually inside a stolen AI model.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/ep-f2180007-9aa8-403d-9a70-5ae8e67026ae.mp3" length="15787364" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-f2180007-9aa8-403d-9a70-5ae8e67026ae</guid>
+    <pubDate>Wed, 30 Dec 2026 12:40:15 +0000</pubDate>
+    <itunes:duration>1313</itunes:duration>
+  
+    <itunes:season>1</itunes:season>
+    <itunes:episode>57</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
+  </item>
 </channel>
 </rss>
