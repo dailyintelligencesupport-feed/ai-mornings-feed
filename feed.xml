@@ -905,5 +905,20 @@ AI Generated</description>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
   </item>
+  <item>
+    <title>Agentic Mornings — January 1, 2027: Telemetry and Data Minimization — What Your AI App Should Never Send Home</title>
+    <description>Anthropic and OpenAI telemetry disclosures, Grok 5 beta pricing, and new state AI laws — then a deep dive on telemetry and data minimization: what your AI app should never send home.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/ep-8a40338e-891f-4a85-ac16-24649effe554.mp3" length="15500804" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-8a40338e-891f-4a85-ac16-24649effe554</guid>
+    <pubDate>Fri, 01 Jan 2027 12:37:49 +0000</pubDate>
+    <itunes:duration>1290</itunes:duration>
+  
+    <itunes:season>1</itunes:season>
+    <itunes:episode>59</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://muse.ai/podcasts/media/792746890580046/c6dcc620-f4b7-4a9c-9ed1-7bd3124daff8/cover.png"/>
+  </item>
 </channel>
 </rss>
